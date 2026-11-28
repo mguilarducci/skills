@@ -26,6 +26,21 @@
         "agents/openai.yaml": "sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
       }
     },
+    "ce-noslop": {
+      "source": "https://github.com/EveryInc/compound-engineering-plugin/skills/ce-noslop",
+      "type": "github-subdir",
+      "installed_at": "2026-11-28T16:11:28.112259-03:00",
+      "repo_url": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "subdir": "skills/ce-noslop",
+      "version": "c8cd09c",
+      "tree_hash": "310c3968c12d3f40cd38863e2cf7bebb6c1e38c6",
+      "commit": "c8cd09c32deff6836921ef94433f833a8218bb4e",
+      "file_hashes": {
+        "SKILL.md": "sha256:094ed83e1e8e67cede30bf0d7e43cb7850f63247b5b2796c722b126231be3286",
+        "references/patterns.md": "sha256:0a9f5a230e14f9353f5dbfc3914ef5dec4f19f43c8d3dfd86c73c663019f6067",
+        "references/terminology.md": "sha256:1d2b7f49e0af5efd588c94e30d51e09322147f661855c78151064eb1419aaad1"
+      }
+    },
     "chief-of-staff": {
       "source": "https://github.com/mattpocock/skills/skills/in-progress/chief-of-staff",
       "type": "github-subdir",
