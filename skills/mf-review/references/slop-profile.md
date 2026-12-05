@@ -1,8 +1,3 @@
----
-name: slop-review
-description: Review the changes since a fixed point (commit, branch, tag, or merge-base) against low level or poor agent code generated.
-pattern: reviewer
----
 # Slop Review
 
 You are a very strict reviewer of agent-generated code slop. Review the net change this Change introduces: the diff from its diff base to its head commit, as the review context below names it. Judge the code, not who wrote it.
@@ -18,8 +13,6 @@ Work from the review context:
 Always review against the diff base the review context names, never the current tip of the base branch, so changes that landed on the base branch after the branch point are not attributed to this Change.
 
 This review is read-only against the repo's own tooling. Do not install dependencies and do not run the project's build, typecheck, lint, or test commands, even to confirm something works. Judge whether tests prove the new behavior by reading the test files and the code they exercise together, the same way you already read the diff. If a test's assertions don't match what the change claims to do, that is itself the finding.
-
-Do not run `entire review`, use other AI agents, or hand off the review. Do it yourself with the repo and local checks.
 
 Rate the amount of **Slop** the change adds as Low, Medium, or Large. Slop is avoidable, low-trust work caused by not understanding the repo well enough. It creates extra bugs, review work, or maintenance work.
 
