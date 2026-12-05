@@ -15,7 +15,7 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 2. (optional) Use an **exploration subagent** to conduct any exploration required by the tickets - relevant codebase files or external documentation. Ensure the exploration subagent can save files - it should save its markdown notes in a directory outside the repo, accessible by all future subagents. This lets **implementer subagents** focus on implementation rather than exploration.
 3. Use a fresh **implementer subagent** for each ticket, each in its own worktree on its own branch.
 4. For each ticket, you create the worktree and branch following convetional branch name prefixes (feat/, fix/, etc.).
-5. For the first agent, you should init the github stack using `gh stack` extension or stack it on other pr that blocks this implementation when it is at least read for review. For the others, you have to stack them in a linear way (#1 -> #2 -> #3).
+5. For the first agent, you should init the github stack using `gh stack` extension or stack it on other pr that blocks this implementation when it is at least read for review. For the others, you have to stack them in a linear way (#1 -> #2 -> #3). Always verify the stack status before dispatch any subagent.
 6. Each implementer subagent:   
    - confirms its worktree is based on the correct stack base branch before starting, and resets onto it if not;
    - calls the Skill tool with `tdd` to build the ticket;
