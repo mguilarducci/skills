@@ -23,8 +23,8 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 7. Once an **implementer subagent** completes, keep it alive and dispatch N fresh **reviewers subagent** with the `mf-code-review` for each profile listed there.
 8. Once an **reviewer subagent** completes, send the findings back to the **implementer subagent** to fix them. 
 9. Repeat the review loop for maximum 5 times and verify with profile must be invoked in each iteration to avoid useless repeatable review. No finding can be kept behind without create an issue for it. Medium or greater severity findings are blockers after the review loop.
-10. Once the review is green, mark set the pull request as `ready to review` and tell the **implementer subagent** to run `/steward` accepting findings/comments from @me and the following bots: greptile, codecov.
-11. While the steward is running, you can start the next ticket with a new **implement subagent** following the rules above. Do not forget use `gh stack`.
+10. Once the review is green, mark set the pull request as `ready to review`.
+11. While the previous PR is ready to review, you can start the next ticket with a new **implement subagent** following the rules above. Do not forget use `gh stack`.
 12. If some change happened in the stack, use `gh stack rebase` and never `git rebase`.
 13. Resolve all the threads any agent fix.
 14. Clean up all **implementer subagent** worktrees.
