@@ -367,14 +367,14 @@
       "source": "https://github.com/mattpocock/skills/skills/engineering/setup-matt-pocock-skills",
       "type": "github-subdir",
       "group": "mattpocock",
-      "installed_at": "2026-12-05T13:04:25.024262-03:00",
+      "installed_at": "2026-12-07T12:34:40.302401-03:00",
       "repo_url": "https://github.com/mattpocock/skills.git",
       "subdir": "skills/engineering/setup-matt-pocock-skills",
-      "version": "f72828b",
-      "tree_hash": "131dbe69c098a7de16ab3f765d293db1fcc1324a",
-      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "version": "b2fb441",
+      "tree_hash": "7379433cdc4d65a022cf6747153be29e38a54fbf",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "file_hashes": {
-        "SKILL.md": "sha256:3c44c6133cdf6cbb087d3d52c2e29856adfbbecc844e29ec07014fdfc6412ad6",
+        "SKILL.md": "sha256:14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5",
         "agents/openai.yaml": "sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939",
         "domain.md": "sha256:593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9",
         "issue-tracker-github.md": "sha256:e1e8bb49fbc9db7b4d469e5b92bc8cdac9fff16829cbbd5c2f6b59b97792de54",
@@ -402,16 +402,16 @@
       "source": "https://github.com/mattpocock/skills/skills/in-progress/setup-ts-deep-modules",
       "type": "github-subdir",
       "group": "mattpocock",
-      "installed_at": "2026-12-05T13:04:25.339118-03:00",
+      "installed_at": "2026-12-07T12:34:40.188216-03:00",
       "repo_url": "https://github.com/mattpocock/skills.git",
       "subdir": "skills/in-progress/setup-ts-deep-modules",
-      "version": "f72828b",
-      "tree_hash": "b32508a8a7d62c07d32d7c5cff84d357719def7f",
-      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "version": "b2fb441",
+      "tree_hash": "cf5989f7012ee8a0157a46f11062c79bd5b83f65",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "file_hashes": {
-        "SKILL.md": "sha256:29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
+        "SKILL.md": "sha256:c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
         "agents/openai.yaml": "sha256:159f680217d50747702620c05fd65734a152185b3219a8ca5ee4630878a354fa",
-        "dependency-cruiser.config.cjs": "sha256:3c4973bec69f73b2117654abf9e666a7c28665b213be20e6d39869e29842428e"
+        "dependency-cruiser.config.cjs": "sha256:25bed905b9261590226d572fd9630877f23c9a63d53be9c61ec74cf6103e9858"
       }
     },
     "mattpocock/software-factory": {
@@ -454,15 +454,14 @@
       "source": "https://github.com/mattpocock/skills/skills/productivity/teach",
       "type": "github-subdir",
       "group": "mattpocock",
-      "installed_at": "2026-12-05T13:04:25.686-03:00",
+      "installed_at": "2026-12-07T12:34:39.956555-03:00",
       "repo_url": "https://github.com/mattpocock/skills.git",
       "subdir": "skills/productivity/teach",
-      "version": "f72828b",
-      "tree_hash": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
-      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "version": "b2fb441",
+      "tree_hash": "d4df5a54aa4c4d5f105c0822446896f296d23867",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "file_hashes": {
-        "GLOSSARY-FORMAT.md": "sha256:9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
-        "LEARNING-RECORD-FORMAT.md": "sha256:701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+        "LEARNING-RECORD-FORMAT.md": "sha256:30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
         "MISSION-FORMAT.md": "sha256:8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
         "RESOURCES-FORMAT.md": "sha256:e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec",
         "SKILL.md": "sha256:550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
@@ -638,33 +637,412 @@
         "agents/openai.yaml": "sha256:56de45430e23104ff178415f5ecf7821d51a9cfabd8814b1607ebf39da2ef5cd"
       }
     },
+    "pydantic/building-pydantic-ai-agents": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/building-pydantic-ai-agents",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.451164-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/building-pydantic-ai-agents",
+      "version": "06d0f39",
+      "tree_hash": "7846010c6b21112164d846f7fdc113fd8c28570e",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:5ec59ada44d914ffec7507550e86f858f81ea66871eba157ca7570ad8ec2300c",
+        "references/AGENTS-CORE.md": "sha256:41bd9af7768ef1b25ead707ac205c9e7bc3dddde92f5ce8466b4b9f1f765fc1f",
+        "references/ARCHITECTURE.md": "sha256:cd2bcb4f90d899e36a067c57457720d703b72f63fbed565ed9b0e3c9615b4029",
+        "references/CAPABILITIES-AND-HOOKS.md": "sha256:1a5ad92ee8bd4bc3e93915e77bfd67b1f4b1c9d722bf7f0d25f7462b8cc48a80",
+        "references/COMMON-TASKS.md": "sha256:094783d6b97e3bdecf7c18a82098c66ec7268e266bdba94857a6a380812a4f5c",
+        "references/INPUT-AND-HISTORY.md": "sha256:bfb317e62de7f5b425ac13e209d8a02a3475f91b556dd1beccac6b94274271fd",
+        "references/NATIVE-TOOLS.md": "sha256:7dd5fcfd8445eebe4f09d0a2da69f227dfa0b3cf900ff4bbe4d63d65177db434",
+        "references/ON-DEMAND-CAPABILITIES.md": "sha256:aa1085db5d9e42d019600acebc689dd4a32ff7447ed0ce51526c5e8dec6572ff",
+        "references/ORCHESTRATION-AND-INTEGRATIONS.md": "sha256:dde888339472af879a591cac962881b4ac556998eabd4bbfd5952942b4a00845",
+        "references/TESTING-AND-DEBUGGING.md": "sha256:d2fa7c931c26a58eaacf804d66b81283db936a46a66621b0f6d2c96077c0333f",
+        "references/TOOLS-ADVANCED.md": "sha256:59ccf0164fabd8827a2d8c538d02306f6a75a0d7459b68a7de35a9e287a234aa",
+        "references/TOOLS-CORE.md": "sha256:88befc9a833571f66607e89a331a38fcb46b093d85941355369c74a07bf1b131",
+        "references/WORKSPACES.md": "sha256:a50e5daaf448d1e9a8bb6083ac58d0d25f66ebad2cc2073e9c1f993dd6d8bb35"
+      }
+    },
+    "pydantic/logfire-codex-connection": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-codex-connection",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.017825-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-codex-connection",
+      "version": "06d0f39",
+      "tree_hash": "3fa162ccc0c2083386c2256662f0a15f0eb0f4ca",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:de8fd6b697e9fe2bcb745b14a370ff2f4fb13c157dda15dce2aacbb2ef174850",
+        "references/connect.md": "sha256:e673196c783b770f0423cc047fcc3af7559f09e3bdce932a89b2aba5b0e8d701",
+        "references/mcp.md": "sha256:b822206ef79f046c953bf448f7ff7c0807235cdb4f7f8ef4cd71983167f16724",
+        "references/status.md": "sha256:d1717bf09891c101196234d2b7f0aba6015579eda92a629890b5d3a7f1d8bb83"
+      }
+    },
+    "pydantic/logfire-coding-agents": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-coding-agents",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.065173-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-coding-agents",
+      "version": "06d0f39",
+      "tree_hash": "2f85314d1ad6185e09fe644fe83549f3c6bc014e",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:2bc6508f1cbcb230aa309d3add96a945bf3d8310a2165523a2291784e85a2fc7",
+        "references/application-gateway.md": "sha256:727078a7aa5e10cf61926a8af60a21eba0000e237c8e1f1d1d0ddd1f72af72a4",
+        "references/connection.md": "sha256:717068ac9cad5b459e98e41fc563a578261a825b5108a7c9a9a69e9c1734299a",
+        "references/gateway.md": "sha256:f330ba936557a9880e141b89b751428c98bc85f282a1e7a79f3cfd4ac63ff078",
+        "references/telemetry.md": "sha256:031976dbabf640451e45201ff4bcd2b92104077e5a88e81ee932b01987cd7e85"
+      }
+    },
+    "pydantic/logfire-evals": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-evals",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.108559-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-evals",
+      "version": "06d0f39",
+      "tree_hash": "94bc90aa714b1df58aaaf35ee230b9d623492a95",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:cdbbc2524c87921dc1c4af6edfe89bb2fa4c17a9007881b338fe698ac18443d8"
+      }
+    },
+    "pydantic/logfire-frontend": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-frontend",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.162165-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-frontend",
+      "version": "06d0f39",
+      "tree_hash": "15555bce1e01fc7a0f41bb20bec6adfc5e43adad",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:961ffd6766fe16d02ee152b71ae53f3b8ec7efbc7126c00804ff48a618034664",
+        "references/capture-profiles.md": "sha256:720cb0fc42984404e5fecb3ae03fb75d77e9132bc0672a99ab8977a8dbf041de",
+        "references/setup.md": "sha256:65d0a01e4e143bfd4cecc75ec141dde0c01fa7e1471209ce42d8f1fc0ef7d013",
+        "references/verification.md": "sha256:9001a7abda5a018e536f755ac3205b580d2616c4397d6e68efef9ad8a455f874"
+      }
+    },
+    "pydantic/logfire-gateway": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-gateway",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.198136-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-gateway",
+      "version": "06d0f39",
+      "tree_hash": "5ef74ade2aa7fda81d0f3e485b114fb53b631020",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:f29f4006216267635924f99528585421648e46b0b5badf196c2606bc89b4999f"
+      }
+    },
+    "pydantic/logfire-instrumentation": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-instrumentation",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.339025-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-instrumentation",
+      "version": "06d0f39",
+      "tree_hash": "bf0d739a904ecc2baffbde7fb6dacd8e10cf1bb3",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:ff1a0ef2c704e09cf9cfbf6f1f2059c700ce3e8fb0e2283e98315ec13046457e",
+        "references/auth.md": "sha256:fed5bb2268a238eecc0e203d95a329e9a22f27865c6106a36c9ebb333bdf6bf7",
+        "references/coverage-map.md": "sha256:d7cd240237192b64a8222e29bc728e4a688333db54785efbbc8fea82200eca0d",
+        "references/javascript/ai-sdk.md": "sha256:9d5aa5d73625d60cc9a3db3c4055f7f23a4127792ca02576176a40cb4835896e",
+        "references/javascript/cloudflare-and-deno.md": "sha256:cc59d20dd2eeaec00af03813e13b6a865998c2cc326861d3e7e0ea8019589f7e",
+        "references/javascript/frameworks.md": "sha256:9d466c4b6519b254e141a2c3b889f35d04134e08056486707de09dc1ca55b367",
+        "references/javascript/installation-and-env.md": "sha256:2a4bad6a2c6056b3d6d43a0017590146ff551f5d6e03ad08f56b1635b7eafe95",
+        "references/javascript/nextjs.md": "sha256:77bd969849e856deb70959e6ab385c1a5468a37d1df4b872e435d258532b26d8",
+        "references/javascript/node-runtime.md": "sha256:7aaed5d4e1127820b478c96688c273978b32a607c630a0af4bbf12006c077a5a",
+        "references/javascript/patterns.md": "sha256:dbc1019d0ee48769eddf4eacb8838f8954abd1246438fb0325fef91e8bf911a6",
+        "references/javascript/project-detection.md": "sha256:d2c56d4197e646fd0a4548f672263bc7aef26272e6dfbab0444c785270989e37",
+        "references/javascript/react-browser.md": "sha256:c2faa2cec294d5e2457b99091f9260ba2f1d8416903a28b84e4165219245b937",
+        "references/javascript/verification-troubleshooting.md": "sha256:b9a9707e0a73c524ad4560753e8d196ab9f0d60d0aa96989ad13913c2300cfc7",
+        "references/python/integrations.md": "sha256:98a9e275b7b2273171402cec630868a6fcd9ed318d461b0d33463944d1f462ab",
+        "references/python/logging-patterns.md": "sha256:f14083826029c41af0c4d9ac84a585b62923b185d8aa89ee9627074bef43dc13",
+        "references/rust/patterns.md": "sha256:bab3687ec5b9291cfb3b08d6b0caec4b95463fc75f841afe83c5489e9a74fdfe"
+      }
+    },
+    "pydantic/logfire-query": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-query",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.40069-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-query",
+      "version": "06d0f39",
+      "tree_hash": "7b4a152444af1a9944097a49eb7bd798eab98312",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:0dec847d1f8c28a615a8e27cfe37dd54ef3866c9ea8f3257588f0cadb5762311",
+        "references/client-usage.md": "sha256:1bbe346e72be85efb3959adc896952e2190bb70ecf477838da53e2e10f2486d6",
+        "references/schema.md": "sha256:1aac04df812fba050e930df6b008a7a734c832bd65bce8d5f1eb4a61ce7e0b38"
+      }
+    },
+    "pydantic/logfire-setup": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-setup",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.433307-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-setup",
+      "version": "06d0f39",
+      "tree_hash": "e6c7f6b8e082e2f76dfee5c2dc25c377afb80105",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:122ca9712d851562b5649ee76a182e27fb6209b61a0f3f4598c69eb84079c00d"
+      }
+    },
+    "pydantic/logfire-ui": {
+      "source": "https://github.com/pydantic/skills/plugins/logfire/skills/logfire-ui",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.476801-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/logfire/skills/logfire-ui",
+      "version": "06d0f39",
+      "tree_hash": "bbbb3b42878835100c07d46f35bb82ea216d57e5",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:b325861f022e8942aa1564fc4c2f4cf9cd8fd74e48e444ba8cd800784e04ee1e"
+      }
+    },
+    "pydantic/migrating-agno-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-agno-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.510675-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-agno-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "fa4b9f9f80a88cb0b6245a17c231481bed120e9d",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:84650df240ba2bc6f490628ca0bd1ae4e8ac8a6319265d16f6059a091ad3f007",
+        "agents/openai.yaml": "sha256:09aebffa527240097166202c8860f7cfdbf2716c5704a5f06f4832160f79b19e",
+        "references/RESEARCH-AND-MAPPING.md": "sha256:b30cef620be51d23a372fea807b582d570479a173bcfed09e310322f77587ee6",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:ed0cf8688dc19e4757d04ea16765cd934176c7065072e7eecd45101362756807"
+      }
+    },
+    "pydantic/migrating-claude-agent-sdk-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-claude-agent-sdk-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.557957-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-claude-agent-sdk-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "7c4da50f994f694ddc874c685b452062c6c23530",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:72f0b0308584bdf24bd0b51db054b58bc7c9f320b81f964da1b608c7383f04aa",
+        "agents/openai.yaml": "sha256:e55539bd0796bf07868f2404da96b3e4c1625b328ff58c15aee7ebf73754e071",
+        "references/RESEARCH-AND-MAPPING.md": "sha256:8eb02e8fab667aa5e960d273171df87b042016228e678290fb72c9f3ccb172e4",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:bd3fc3bb16772eb7845270249a525ff277af38e74ec7271472509c7ca6eb9250"
+      }
+    },
+    "pydantic/migrating-deep-agents-to-pydantic-ai-harness": {
+      "source": "https://github.com/pydantic/skills/plugins/pydantic-ai-harness/skills/migrating-deep-agents-to-pydantic-ai-harness",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.585201-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/pydantic-ai-harness/skills/migrating-deep-agents-to-pydantic-ai-harness",
+      "version": "06d0f39",
+      "tree_hash": "e5ef036f0d01ed4363c293bf03fe219a6e3f7b7f",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:21a58bbcc65d94702db2170e184168908f633c9ffd4872882e04bebc0e58f013",
+        "agents/openai.yaml": "sha256:d7d80f0f36072ad0c194e82e3f54f74dac08b3f2184804a155028c3b1ac66975",
+        "references/CONTEXT-AND-EXECUTION.md": "sha256:74dd7f950e6ba7daf322c410efa9fcbe88d8f9b64decb75b88d4a6d3e2ce983c",
+        "references/CORE-MIGRATION.md": "sha256:be7604f883f4c32ebe6812ab06c4211fb47a78e0e9bd97ef3073f25ee3621b7c",
+        "references/HOSTS-AND-PROTOCOLS.md": "sha256:ec21f584ce712142e7b2f37553705b7c1303bb1bba0ea7a141ef224bb0a385eb",
+        "references/ORCHESTRATION-AND-RECOVERY.md": "sha256:ce9638bde072692e4ff9c0f35ca10d59ba972e0babd7a4e09f60c47ea53962b3",
+        "references/TESTED-COMPOSITION.md": "sha256:adc4d23a847a534c83453bc934e5587233a7efa3c8c94a3b5b290653551b501e",
+        "references/VALIDATION.md": "sha256:1a9e3342bf359893b0d3066fdb586312080ecc0d0bca44b33e327f5f10310610"
+      }
+    },
+    "pydantic/migrating-google-adk-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-google-adk-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.610151-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-google-adk-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "daf476040d379de0fcd74257491cd52530325b03",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:b5e64220b51cefa283178b3c1d880f18ffbe49a1869982e7a7e321bbb70434e1",
+        "agents/openai.yaml": "sha256:d0a2a54f2b64567e1982d16ed39c0f8a3261dd8a70bc27ad6b8bdd449ce6dec3",
+        "references/CONCEPT-MAPPING.md": "sha256:07c1c04cb8b0de9540cf10e6f947958769af3ae1e33b40ca580f70ebefb9c2d0",
+        "references/SEMANTIC-GAPS.md": "sha256:7e1057e82d3d4b7d917d92e6d77fb802e1a8574a7710e2bf89e73ae34d291d42",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:32388a11d6c4c189b7403835e8183055384e618832683f73529b976c62746859"
+      }
+    },
+    "pydantic/migrating-langchain-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-langchain-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.757521-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-langchain-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "6d49e64372bf4defd86e4fc6d6298e6dc5c1e3ac",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:fa3e3698d7b4855ff41f1f3147badeba1632e4c77771a8bd72e72166d3cf6b74",
+        "agents/openai.yaml": "sha256:5f473508baf0b8cd3ea297a44c234fe86f7acdd48e9f646eb11c1124ff910719",
+        "references/CONCEPT-MAPPING.md": "sha256:b7b514c79b349de1c7f29adac8d31fd2d3ef0ba1057dfd208a1776a9f8f8900e",
+        "references/DEEP-AGENTS-MAPPING.md": "sha256:dc04684f7bb9bda3c82c2cc75bae613838697c60b83ec76d2ed40c2c35a6987e",
+        "references/LOGFIRE-VERIFICATION.md": "sha256:3bcd766b0129343b6a92dee72d9714969d22d8fe1bd589b12503b3d1ade21ba5",
+        "references/SEMANTIC-GAPS.md": "sha256:00c7f5743b010da19e89151116f8a51b259e4b516c744aae7f248f85a7f62347",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:1b31370b7df361c9022ea36b364697a116f03ce73f9869bcc51c1ed0a7cc76c2",
+        "references/WORKAROUND-RECIPES.md": "sha256:c65fb4f38740231ee5924396a38c0c6820b322c48fdab401fb2ecffffad53f2d"
+      }
+    },
+    "pydantic/migrating-mastra-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-mastra-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.809473-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-mastra-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "9b8a2b3086e8b3e68e262ed4bff35e7b73e247fd",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:721f38c7611118581fb4fb65366e52d4289db548cbd73e900642077247733d82",
+        "agents/openai.yaml": "sha256:b6c9186a81ee93401ff5c9e8883642da0ab895a473b365b273d7c9a0ed8fad57",
+        "references/RESEARCH-AND-MAPPING.md": "sha256:6bf9a6853aede2ede5237d1597c6745d4ae1c0be25421c0a1973cf0f0c6570c6",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:d491f140e006471f83f9f021ed98fc6cfc2ce1a6726f9e7de91216688eb47d70"
+      }
+    },
+    "pydantic/migrating-openai-agents-sdk-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-openai-agents-sdk-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.861134-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-openai-agents-sdk-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "b83a55e606ce132d1f4dcdf3142ab79a37346911",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:a4d08cccc6f650db7e1e7e89af52f4a9abc83093c11cc1d720cbac88d85c3069",
+        "agents/openai.yaml": "sha256:460fb927a21f1d60240842e7fb8e84ad22934dc303624c10556e620a7c0d364a",
+        "references/CONCEPT-MAPPING.md": "sha256:6dcdb79cf998a5484f2deb5ff7f53aaa1844d9c5998caba2f914980457a79f5e",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:6b8373d997118e30d5a48f8a76429a5008f53b9fa2b358863f9e3026e0a891d1"
+      }
+    },
+    "pydantic/migrating-pi-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-pi-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.918119-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-pi-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "8ac435ebb578223fa5b006f244af4647e5fc5b08",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:3011d66196adc26d04624633e39a1fb0ce92af77742ce5e1ef564fa69b32a483",
+        "agents/openai.yaml": "sha256:07e14262946c7e3287413a39a0dee4a25ee1c5370c995047376778c0bb7bc8db",
+        "references/RESEARCH-AND-MAPPING.md": "sha256:15e950090092a60249be053abe1b147932989bfe8d95e2755d597bad6a55eef6",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:4fed2ca60d895f9cdb161862e78c4ec8806cef71a4681508cceda02d631bff8f"
+      }
+    },
+    "pydantic/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai": {
+      "source": "https://github.com/pydantic/skills/plugins/ai/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:33:59.976373-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/ai/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+      "version": "06d0f39",
+      "tree_hash": "69bce72ffc336eaa2dbf33814cc68ce7ba6cba9c",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:70ef3f68ed69d867a441b55be684e3c7406d2a8d6e755f48008823a9d129e646",
+        "agents/openai.yaml": "sha256:04e36fd25ad1fdabef1629d7d318198977373ea03f3bb37bb5303684fd2ff63f",
+        "references/RESEARCH-AND-MAPPING.md": "sha256:d5323be2b684f5e37dc7b16664140716bd7cc97abde2df5c39e105684d5b4dfb",
+        "references/VERIFICATION-AND-CUTOVER.md": "sha256:9cad8c13461a946b1c2223aa7e2628144eb1338f464c94eafa5ff1c3b3edca27"
+      }
+    },
+    "pydantic/pydantic": {
+      "source": "https://github.com/pydantic/skills/plugins/pydantic/skills/pydantic",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.517097-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/pydantic/skills/pydantic",
+      "version": "06d0f39",
+      "tree_hash": "177519a6580cd617767ca75c9d53c69ab15ffd14",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:7bcdd69da9686e1cacf1745280b23e9fb78ccd7f3a7100fed7ad5fba0dc6ed64"
+      }
+    },
+    "pydantic/pydantic-ai-harness": {
+      "source": "https://github.com/pydantic/skills/plugins/pydantic-ai-harness/skills/pydantic-ai-harness",
+      "type": "github-subdir",
+      "group": "pydantic",
+      "installed_at": "2026-12-07T12:34:00.850873-03:00",
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "subdir": "plugins/pydantic-ai-harness/skills/pydantic-ai-harness",
+      "version": "06d0f39",
+      "tree_hash": "c019700223aa0137c2a38d7c7fdb1eeb0fbf0e39",
+      "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+      "file_hashes": {
+        "SKILL.md": "sha256:46a3ef21e98befb2e5d1414aeee67f1fd681540d7c60d52ea0268dee9a497afe",
+        "references/CODE-MODE.md": "sha256:98a99ecdca08cbd876bef0d118e2f463f77d27d77da211e191d2c6be3219a8e4",
+        "references/CODING-AND-WORKSPACES.md": "sha256:f0ed206f59f4c496e810db196b98a603e0124658298c14d9ffb4f7315819bfec",
+        "references/CONTEXT-MANAGEMENT.md": "sha256:9e081bdea15c7b03cb8dd102b7f22e3c79eedf10259034b8a770d26fe8001f16",
+        "references/CONTROL-AND-SAFETY.md": "sha256:dd96c79782f0f5348f214fd09a3b24134c7101ae4ea2d9243dce0f25bd0c62c5",
+        "references/DELEGATION-AND-PLANNING.md": "sha256:11ac15a118cda6f5c7bbb073ceb98d56b5604a2a6719a27f1b54436814b45dde",
+        "references/HOSTED-INTEGRATIONS.md": "sha256:21f896f09b783747dacbf945c7844489a8d3a5901d2ddbbf51859760d50c5de2",
+        "references/KNOWLEDGE-AND-MEMORY.md": "sha256:1092c6b3bff8d6df2e628a5fe38d4c2037f6fa08bcbe319869569e700a3460a4",
+        "references/RESEARCH-AND-BROWSING.md": "sha256:66ba2a46f2bc7c286e1eb9e161465dec5653795947835ad062dc158f8bb36821",
+        "references/RUNTIME-AND-EXTENSION.md": "sha256:6b68d673ca637735bfc2c018bd98b6856ef4ddade74cdfec811b09cb0750142a",
+        "references/TESTING-AND-DEBUGGING.md": "sha256:0ed01cd5a087fbb0146d246cc645d221b4a6f45724c1640b98aa4ddd22968fc6"
+      }
+    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
-      "installed_at": "2026-12-05T12:58:27.838299-03:00",
+      "installed_at": "2026-12-07T12:34:49.29806-03:00",
       "repo_url": "https://github.com/runkids/skillshare.git",
       "subdir": "skills/skillshare",
-      "version": "26b9244",
-      "tree_hash": "1c15e3995c6d0a4ef6cbf04415efcf5f9b6aebcc",
-      "commit": "26b92446ba7b3c2805190d008abaa81536b334d3",
+      "version": "a2cb89c",
+      "tree_hash": "91e52144ee3fadfd54e0923edd3465b15f11b6f4",
+      "commit": "a2cb89c267d97b454dec5ffd38854ca8a8a27a34",
       "file_hashes": {
-        "SKILL.md": "sha256:0f642cc3962d2ea3322c02199e490fa5b7dd4b016b387781e5670316da2f5051",
-        "references/TROUBLESHOOTING.md": "sha256:6964001f3f1fcbaadf0daae7478724ffd12196c20c7b3762876385670660cd99",
+        "SKILL.md": "sha256:9247a00b0cc116201f943489dd5381606e599ce46b286d8e8802cb7b6466a757",
+        "references/TROUBLESHOOTING.md": "sha256:b77e0e5df65150659c09f440f5690269fa9167ee64c0176f7cc971e3ba1cb2b9",
         "references/audit-review.md": "sha256:8ce54d8440a56078da8d7a1849000ae985346c950de3c49164eab21049ff2924",
         "references/audit.md": "sha256:ccd919883c202be50105160d47f9b9d0c5b09a0b0b75de305e291688be071782",
         "references/backup.md": "sha256:d794b66b18120cfaae0dcb3773031a08426895fd618d02393337a1eb57f98f6f",
-        "references/extras.md": "sha256:0845bb01f48b1ee6c91eee756319e301b224cec0f944b90dbee370934d0dbb57",
+        "references/extras.md": "sha256:6956854a58e667338edb4e471417b9251734745c08640f5b960f3a93960dec15",
         "references/hooks.md": "sha256:097a3ff6cd3af76f0f175438639e17336af5b47d92fd33b3e6421dfb7e9f620f",
         "references/init.md": "sha256:bd5206d3f614c6c32b1c930cc07dd93fe893bb041838af12b612f17f55af78e3",
-        "references/install.md": "sha256:0006ac4c3e107c91bb496117d8d952b396b30e71b79695980578e677f97b1546",
+        "references/install.md": "sha256:d081557c0cb568570118d2e676510391f04bea54cf174b7a9d26fe601608c32e",
         "references/log.md": "sha256:f726e59328ac1cb367cd7d5eaa257149d7f56ef5c650d9e0f9c7a091c0f9c442",
-        "references/mcp.md": "sha256:386cd9a9dbca072d0629ab941a846b213997be543ced85e3a93c61d0c1a497f4",
+        "references/mcp.md": "sha256:d8d65a2e8bd7d7b2630e3c4024ed4d52474bbfa07a1c1f278067911689c33e6c",
         "references/memory-review.md": "sha256:e9fabed005f282c6702788bfe1a01aeca986184d48eadccf3ef0e9f4e465f5e3",
         "references/native-agents.md": "sha256:31b8b5255344310cf259dac99eff19e609ca3d6b99558e66a7cbe5033e2f02d4",
-        "references/plugins.md": "sha256:7f925bfce2099a417c8e6ddb3af742f04a24e71eeeb598afda5144f8979ed256",
-        "references/status.md": "sha256:5b21027d88358eed293f27555158bf12385f8a44c132f1937edfa3d03162df5e",
-        "references/sync.md": "sha256:c80acf3d81c18ac31d52caf89a9815dadc5936e4dcaf3a6e1c5db9e06ed40efa",
-        "references/targets.md": "sha256:fee6f25a3fa16568a2ad8adc9a55db766209f9eb78629f95418ae0adb0173d96",
+        "references/plugins.md": "sha256:f10c0af3fef041dc258025f6c485cf8b0740f05cc823b78934cd6dd7c4899d48",
+        "references/status.md": "sha256:3e7bd3c3151a1c816626c24c0565b0e4a00407dad21f9260410b79b19cb64e5c",
+        "references/sync.md": "sha256:6feaeab8731bdf7dc0a68eef9b08b4c66c42d61dd7623c47ec0fd9afec417bd5",
+        "references/targets.md": "sha256:dfb344729b70d3dd360e91ea9e3cd369c76b83d9fbfa16d7c0dc92154f393781",
         "references/trash.md": "sha256:2c708df8e50b415b51713bddfbdb8ea95620e35ed49110946fcfcd0047c66945",
         "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
       }
@@ -1015,6 +1393,54 @@
         "skills/verification-before-completion",
         "skills/writing-plans",
         "skills/writing-skills"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/pydantic/skills.git",
+      "skills": [
+        "plugins/ai/skills/building-pydantic-ai-agents",
+        "plugins/ai/skills/migrating-agno-to-pydantic-ai",
+        "plugins/ai/skills/migrating-claude-agent-sdk-to-pydantic-ai",
+        "plugins/ai/skills/migrating-google-adk-to-pydantic-ai",
+        "plugins/ai/skills/migrating-langchain-to-pydantic-ai",
+        "plugins/ai/skills/migrating-mastra-to-pydantic-ai",
+        "plugins/ai/skills/migrating-openai-agents-sdk-to-pydantic-ai",
+        "plugins/ai/skills/migrating-pi-to-pydantic-ai",
+        "plugins/ai/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+        "plugins/logfire/skills/logfire-codex-connection",
+        "plugins/logfire/skills/logfire-coding-agents",
+        "plugins/logfire/skills/logfire-evals",
+        "plugins/logfire/skills/logfire-frontend",
+        "plugins/logfire/skills/logfire-gateway",
+        "plugins/logfire/skills/logfire-infrastructure",
+        "plugins/logfire/skills/logfire-instrumentation",
+        "plugins/logfire/skills/logfire-query",
+        "plugins/logfire/skills/logfire-setup",
+        "plugins/logfire/skills/logfire-ui",
+        "plugins/pydantic-ai-harness/skills/migrating-deep-agents-to-pydantic-ai-harness",
+        "plugins/pydantic-ai-harness/skills/pydantic-ai-harness",
+        "plugins/pydantic/skills/pydantic",
+        "skills/building-pydantic-ai-agents",
+        "skills/logfire-coding-agents",
+        "skills/logfire-evals",
+        "skills/logfire-frontend",
+        "skills/logfire-gateway",
+        "skills/logfire-infrastructure",
+        "skills/logfire-instrumentation",
+        "skills/logfire-query",
+        "skills/logfire-setup",
+        "skills/logfire-ui",
+        "skills/migrating-agno-to-pydantic-ai",
+        "skills/migrating-claude-agent-sdk-to-pydantic-ai",
+        "skills/migrating-deep-agents-to-pydantic-ai-harness",
+        "skills/migrating-google-adk-to-pydantic-ai",
+        "skills/migrating-langchain-to-pydantic-ai",
+        "skills/migrating-mastra-to-pydantic-ai",
+        "skills/migrating-openai-agents-sdk-to-pydantic-ai",
+        "skills/migrating-pi-to-pydantic-ai",
+        "skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+        "skills/pydantic",
+        "skills/pydantic-ai-harness"
       ]
     }
   ]
