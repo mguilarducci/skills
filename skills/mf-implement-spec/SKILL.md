@@ -22,7 +22,7 @@ Communication to and from subagents should be sparse. Communicate primarily thro
    - open a draft pull request using the `pr` skill and append `Closes #<sub-issue-number>` before reporting done 
 7. Once an **implementer subagent** completes, keep it alive and dispatch N fresh **reviewers subagent** with the `mf-code-review` for each profile listed there.
 8. Once an **reviewer subagent** completes, send the findings back to the **implementer subagent** to fix them. 
-9. Repeat the review loop for maximum 5 times and verify with profile must be invoked in each iteration to avoid useless repeatable review. No finding can be kept behind without create an issue for it. Medium or greater severity findings are blockers after the review loop.
+9. Repeat the review loop for maximum 3 times and verify with profile must be invoked in each iteration to avoid useless repeatable review. No finding can be kept behind without create an issue for it. Medium or greater severity findings are blockers after the review loop. But you dont need to dispatch all subagents for next turns. Dispatch only the necessary. 
 10. Once the review is green, mark set the pull request as `ready to review`.
 11. While the previous PR is ready to review, you can start the next ticket with a new **implement subagent** following the rules above. Do not forget use `gh stack`.
 12. If some change happened in the stack, use `gh stack rebase` and never `git rebase`.
