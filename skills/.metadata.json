@@ -1016,17 +1016,89 @@
         "references/TESTING-AND-DEBUGGING.md": "sha256:0ed01cd5a087fbb0146d246cc645d221b4a6f45724c1640b98aa4ddd22968fc6"
       }
     },
+    "restate/building-restate-services": {
+      "source": "https://github.com/restatedev/skills/plugins/restatedev/skills/building-restate-services",
+      "type": "github-subdir",
+      "group": "restate",
+      "installed_at": "2026-12-08T12:17:02.609146-03:00",
+      "repo_url": "https://github.com/restatedev/skills.git",
+      "subdir": "plugins/restatedev/skills/building-restate-services",
+      "version": "d18e58a",
+      "tree_hash": "7d251488885be3b9256e1f74e101788c8b0bf13f",
+      "commit": "d18e58a5b39f94fa02baed94c312607ba62d1cf1",
+      "file_hashes": {
+        "SKILL.md": "sha256:bc5a1be4e780f4bddfc291b9b8edaad4f6530a25ccfcc10499a9d3fc1e2fe69b",
+        "references/ai-agents.md": "sha256:669b37505b28334c65246d6f64d10c871f8695862e41c96ff0603a5e5917551e",
+        "references/debug-applications.md": "sha256:6c3ad48b9e2d904e60224c827144319a004f916aa8ef95e1548c9b9e10beb197",
+        "references/design-and-architecture.md": "sha256:8bc74f73695f4b5b4e8d14b0cb82a4fa05bfd3188587ec46b2f651e075a8eecc",
+        "references/flow-control-and-scopes.md": "sha256:7326c4a5e11f8ca7cb3baaf62773d7964494407dddff2481cf382c51748edbed",
+        "references/go/api-and-pitfalls.md": "sha256:733ef5567ffa619071f96b23ab0b955e2fcf67313e45013d539f810af4b4a218",
+        "references/invocation-lifecycle.md": "sha256:6e40f88afe6b3a32d1b4935772679fa846b89f738dc737df3d4380ecfee5c33c",
+        "references/java/api-and-pitfalls.md": "sha256:5ca5251040704e52210cc1235b2b8373876fdf49247caafefbd1badbd8a8bdea",
+        "references/python/api-and-pitfalls.md": "sha256:f2e8124b92c749260280293bf67685802a00ee2c6c5a3e557ca263dbe4532faa",
+        "references/python/restate-google-adk-agents.md": "sha256:6bd6ce8783885f2f58565f6e3cb48d9e0104ba9ade892acb0948ce172dbfdb4c",
+        "references/python/restate-langchain-agents.md": "sha256:2cd61fce0cd619a0aacde7466952ff53c3cc1c8517cc7f3ad58a44452f5142ea",
+        "references/python/restate-openai-agents-agents.md": "sha256:231e6b853f997386a162b1a7e75b19eb07b0c3e9032dc4110bb9a343905668ef",
+        "references/python/restate-pydantic-ai-agents.md": "sha256:c5459ef1fe19d751a591da42d01d91372671581574b1ad56a4e2ef25fa19b33f",
+        "references/translate-to-restate.md": "sha256:b55766e715dec72e9d15b39261c17b29ddcb2ca668a6d535b0a573c840182bdf",
+        "references/ts/api-and-pitfalls.md": "sha256:5b0fbc433d6db2d7f8f16e69616c64adf0a4f5891e1e217a8aab2261dee7523c",
+        "references/ts/durable-coroutines.md": "sha256:f4cc49025b002243c3e06dbc318a985cb2d2a8bedf6475415a11dcccf4bbd683",
+        "references/ts/restate-vercel-ai-agents.md": "sha256:dec234ed28836b9f116e78b8495ec1694b1d354595cb883251935d3d3b18a652"
+      }
+    },
+    "restate/restate-gen-sdk": {
+      "source": "https://github.com/restatedev/skills/plugins/restatedev/skills/restate-gen-sdk",
+      "type": "github-subdir",
+      "group": "restate",
+      "installed_at": "2026-12-08T12:17:02.691769-03:00",
+      "repo_url": "https://github.com/restatedev/skills.git",
+      "subdir": "plugins/restatedev/skills/restate-gen-sdk",
+      "version": "d18e58a",
+      "tree_hash": "35812619e398bcf0b9c3976066fe22489bb4356b",
+      "commit": "d18e58a5b39f94fa02baed94c312607ba62d1cf1",
+      "file_hashes": {
+        "SKILL.md": "sha256:49158e2e0e88f605edc0ad0a05f876c23d6871acaca4a291d790cf3f9a2230fe",
+        "references/composition.md": "sha256:bc0d4d5880762de2f1f51b782dd10b0562a083aa5c751861adf10b072de40632",
+        "references/handlers-and-state.md": "sha256:e5b073f18c9f91318bcfb40fe38be0fdaf0f055cf615f7c5141210332e30a42a",
+        "references/patterns.md": "sha256:d54bbfe5a0befe5b021ac091965db3f6d6a9b52d440c16cae4d4a07bdc13dc82",
+        "references/running-and-testing.md": "sha256:45901976e1d96b0776cfb2cb800f0f9ec23e69c5e624882ff94a1e8206ccab4d",
+        "references/side-effects-and-errors.md": "sha256:77c2c644f9729b9d964a90267cc925126308a461c50b2430151c84101a292699",
+        "references/waiting-and-signals.md": "sha256:e0387de4afde6015e9304f03034b00e0683938b56f7031f69d6820bc5fcfd36b"
+      }
+    },
+    "restate/restate-harness": {
+      "source": "https://github.com/restatedev/skills/plugins/restatedev/skills/restate-harness",
+      "type": "github-subdir",
+      "group": "restate",
+      "installed_at": "2026-12-08T12:17:02.854235-03:00",
+      "repo_url": "https://github.com/restatedev/skills.git",
+      "subdir": "plugins/restatedev/skills/restate-harness",
+      "version": "d18e58a",
+      "tree_hash": "74995c455294682edbbd88211bee92725297a06a",
+      "commit": "d18e58a5b39f94fa02baed94c312607ba62d1cf1",
+      "file_hashes": {
+        "SKILL.md": "sha256:541c8fff394c2554ed7592d193e5e12203d0e9cf1007fb566ed43dbbabc83864",
+        "references/agent-basics.md": "sha256:868f480082af00e64397ce9e351b1ffdc69c34808421fb267c4dab4886af6e05",
+        "references/approvals-and-guardrails.md": "sha256:bfa99377d02f253e7f19865e72a38b1936de63d16bc1944aae95cf676318a113",
+        "references/conversations-and-controls.md": "sha256:2090aa3fb31c8d8521dee8c84417ee1e1fe2e2ae3b81d5ceef27a6228b1e3e35",
+        "references/error-handling.md": "sha256:68b7fbb2715818c51db3696f0df285d13965e65ec6e3bcc44044c16e030255cf",
+        "references/models-and-testing.md": "sha256:f12a6da27730984b730d30e7f22c565fec7523fde9fbabd7b6f66d4cf4097e4b",
+        "references/multi-agent.md": "sha256:f5e8726141735ed3786ed1a8770e1847988151a89f740e9f113a456ed280db97",
+        "references/reasoning.md": "sha256:2602ef79658876cd93f6eafafe6c7f322ee3ed6c6980e32ee0aa9bc54ae7c0d7",
+        "references/tools.md": "sha256:46edc47aaeabbd189b88ae0fe758307442fe966ab68ed6175428f9395f1fe7bd"
+      }
+    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
-      "installed_at": "2026-12-07T12:34:49.29806-03:00",
+      "installed_at": "2026-12-08T12:17:15.484563-03:00",
       "repo_url": "https://github.com/runkids/skillshare.git",
       "subdir": "skills/skillshare",
-      "version": "a2cb89c",
-      "tree_hash": "91e52144ee3fadfd54e0923edd3465b15f11b6f4",
-      "commit": "a2cb89c267d97b454dec5ffd38854ca8a8a27a34",
+      "version": "47c9508",
+      "tree_hash": "68e97f1a7557c60179561f70320c6b583ed7386e",
+      "commit": "47c9508d9fa89b6edfe1be736765a337261bd7d7",
       "file_hashes": {
-        "SKILL.md": "sha256:9247a00b0cc116201f943489dd5381606e599ce46b286d8e8802cb7b6466a757",
+        "SKILL.md": "sha256:29245dd89b0f5d02db04d4b6a06d11b6e4e9bf4bb1655534b928c7683fc2b0d6",
         "references/TROUBLESHOOTING.md": "sha256:b77e0e5df65150659c09f440f5690269fa9167ee64c0176f7cc971e3ba1cb2b9",
         "references/audit-review.md": "sha256:8ce54d8440a56078da8d7a1849000ae985346c950de3c49164eab21049ff2924",
         "references/audit.md": "sha256:ccd919883c202be50105160d47f9b9d0c5b09a0b0b75de305e291688be071782",
@@ -1034,15 +1106,15 @@
         "references/extras.md": "sha256:6956854a58e667338edb4e471417b9251734745c08640f5b960f3a93960dec15",
         "references/hooks.md": "sha256:097a3ff6cd3af76f0f175438639e17336af5b47d92fd33b3e6421dfb7e9f620f",
         "references/init.md": "sha256:bd5206d3f614c6c32b1c930cc07dd93fe893bb041838af12b612f17f55af78e3",
-        "references/install.md": "sha256:d081557c0cb568570118d2e676510391f04bea54cf174b7a9d26fe601608c32e",
+        "references/install.md": "sha256:639943cdf118d7d17713e48f2e8f81a8185727ab7cf27187d19e5e02319ae760",
         "references/log.md": "sha256:f726e59328ac1cb367cd7d5eaa257149d7f56ef5c650d9e0f9c7a091c0f9c442",
         "references/mcp.md": "sha256:d8d65a2e8bd7d7b2630e3c4024ed4d52474bbfa07a1c1f278067911689c33e6c",
         "references/memory-review.md": "sha256:e9fabed005f282c6702788bfe1a01aeca986184d48eadccf3ef0e9f4e465f5e3",
         "references/native-agents.md": "sha256:31b8b5255344310cf259dac99eff19e609ca3d6b99558e66a7cbe5033e2f02d4",
-        "references/plugins.md": "sha256:f10c0af3fef041dc258025f6c485cf8b0740f05cc823b78934cd6dd7c4899d48",
+        "references/plugins.md": "sha256:c021cd252cb534078cc655387282ef371e350ed4a8a2f8e4ac823eb89a118113",
         "references/status.md": "sha256:3e7bd3c3151a1c816626c24c0565b0e4a00407dad21f9260410b79b19cb64e5c",
         "references/sync.md": "sha256:6feaeab8731bdf7dc0a68eef9b08b4c66c42d61dd7623c47ec0fd9afec417bd5",
-        "references/targets.md": "sha256:dfb344729b70d3dd360e91ea9e3cd369c76b83d9fbfa16d7c0dc92154f393781",
+        "references/targets.md": "sha256:ddfbda39887b5fe3550228fa1df2f1260b51af83044e2faabc48569cb13e65c7",
         "references/trash.md": "sha256:2c708df8e50b415b51713bddfbdb8ea95620e35ed49110946fcfcd0047c66945",
         "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
       }
@@ -1441,6 +1513,14 @@
         "skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
         "skills/pydantic",
         "skills/pydantic-ai-harness"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/restatedev/skills.git",
+      "skills": [
+        "plugins/restatedev/skills/building-restate-services",
+        "plugins/restatedev/skills/restate-gen-sdk",
+        "plugins/restatedev/skills/restate-harness"
       ]
     }
   ]
