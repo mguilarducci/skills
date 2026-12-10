@@ -1,6 +1,175 @@
 {
   "version": 1,
   "entries": {
+    "entire/address-findings": {
+      "source": "https://github.com/entireio/skills/skills/address-findings",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.535493-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/address-findings",
+      "version": "af6cd3f",
+      "tree_hash": "46c7f1b49ada037a4577eef9a9155de78a3ccbab",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:885e0768fb732eeb12405f32d026462d516919a288686d8126eedfcfa5599253"
+      }
+    },
+    "entire/explain": {
+      "source": "https://github.com/entireio/skills/skills/explain",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.581177-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/explain",
+      "version": "af6cd3f",
+      "tree_hash": "913bff01b01be99d614e28717cb4a2552b072f76",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:27df00caeb6ac004ba4b389734ec009f05cb8576b53fe924ed165804d65f9f39"
+      }
+    },
+    "entire/recall": {
+      "source": "https://github.com/entireio/skills/skills/recall",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.620086-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/recall",
+      "version": "af6cd3f",
+      "tree_hash": "03b5c96416ad73a6972a4744d61d88d10799e113",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:d56489610f4eb82410471e09d5b8f5cb331ea5ade523781b6cc2707e7dd17402"
+      }
+    },
+    "entire/replay": {
+      "source": "https://github.com/entireio/skills/skills/replay",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.659161-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/replay",
+      "version": "af6cd3f",
+      "tree_hash": "0ef500be67c8a14e4005423f01d10da5aa4ff3ab",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:dcd2a003d24a78db76761c9e64101e4d046c444a406ce0b9a55761eb460b504f"
+      }
+    },
+    "entire/review": {
+      "source": "https://github.com/entireio/skills/skills/review",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.705664-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/review",
+      "version": "af6cd3f",
+      "tree_hash": "186df4e29e932fde57941a136b9baf78dae6c389",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:cdde4df781a97fa8de2bbc59788c7d223934380eb7d232e75f0cb3e3f28fac4a",
+        "references/review-rules.md": "sha256:424aa6affe1716fc33379035515140cc97e599c570cb3d37a3239d18c44a1cb7"
+      }
+    },
+    "entire/search": {
+      "source": "https://github.com/entireio/skills/skills/search",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.747244-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/search",
+      "version": "af6cd3f",
+      "tree_hash": "71aa28adb1e2692838bc9d509073ef1217e67447",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:00aa6560aed286d518385f15eea16a047fab9397c302dc5d7bd646c2aaba142e"
+      }
+    },
+    "entire/session-crosslink": {
+      "source": "https://github.com/entireio/skills/skills/session-crosslink",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.79534-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/session-crosslink",
+      "version": "af6cd3f",
+      "tree_hash": "7a98eda999c5e46d8cded97249d707c2a92f2870",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:25aa029240ed83d8cfd1c19fc079fbb95bec7ede160c7aa77db58ff1de49e5e8"
+      }
+    },
+    "entire/session-handoff": {
+      "source": "https://github.com/entireio/skills/skills/session-handoff",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.83901-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/session-handoff",
+      "version": "af6cd3f",
+      "tree_hash": "f2dd4b3484540b9519295d9a06f1308c959bc264",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:c1e4799cd74a86df8288593b41d011813b516880a14f8f9ca7ccf77027e3ed5a"
+      }
+    },
+    "entire/session-to-skill": {
+      "source": "https://github.com/entireio/skills/skills/session-to-skill",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.87838-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/session-to-skill",
+      "version": "af6cd3f",
+      "tree_hash": "0ec52f40a7808deeed6ca26a7b12daf5d8e76ae4",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:ec78fef3b093d515014c8094b2ff85d858d73502653d18acdb402963a4b6f2fc"
+      }
+    },
+    "entire/teach": {
+      "source": "https://github.com/entireio/skills/skills/teach",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.916266-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/teach",
+      "version": "af6cd3f",
+      "tree_hash": "39c59134ce8638acb4b3ce6a617b90358b993566",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:8cd6cecf7be1d784fd7a0967bb809c7fa6f419417b931219a1df9743d11bba06"
+      }
+    },
+    "entire/using-entire": {
+      "source": "https://github.com/entireio/skills/skills/using-entire",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:24.956945-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/using-entire",
+      "version": "af6cd3f",
+      "tree_hash": "aa6423c597e971b6d5f52385dbf484273b9c2b1f",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:aab624ca35cba8c1aafeadeca01db3157acd42ab14515a7b4348c5e4be60353d"
+      }
+    },
+    "entire/what-happened": {
+      "source": "https://github.com/entireio/skills/skills/what-happened",
+      "type": "github-subdir",
+      "group": "entire",
+      "installed_at": "2026-12-10T13:16:25.003838-03:00",
+      "repo_url": "https://github.com/entireio/skills.git",
+      "subdir": "skills/what-happened",
+      "version": "af6cd3f",
+      "tree_hash": "fd054cd1ff17ff58f2e95685b89f9852a9326d44",
+      "commit": "af6cd3fce1852a7214c43bbf64315900196ad4ee",
+      "file_hashes": {
+        "SKILL.md": "sha256:c4f21d0ddcb9a766e481e50e3de6cf52634eaeef8f6631bbc432984b840498dc"
+      }
+    },
     "mattpocock/ask-matt": {
       "source": "https://github.com/mattpocock/skills/skills/engineering/ask-matt",
       "type": "github-subdir",
@@ -1521,6 +1690,23 @@
         "plugins/restatedev/skills/building-restate-services",
         "plugins/restatedev/skills/restate-gen-sdk",
         "plugins/restatedev/skills/restate-harness"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/entireio/skills.git",
+      "skills": [
+        "skills/address-findings",
+        "skills/explain",
+        "skills/recall",
+        "skills/replay",
+        "skills/review",
+        "skills/search",
+        "skills/session-crosslink",
+        "skills/session-handoff",
+        "skills/session-to-skill",
+        "skills/teach",
+        "skills/using-entire",
+        "skills/what-happened"
       ]
     }
   ]
