@@ -806,6 +806,225 @@
         "agents/openai.yaml": "sha256:56de45430e23104ff178415f5ecf7821d51a9cfabd8814b1607ebf39da2ef5cd"
       }
     },
+    "prisma/prisma-cli": {
+      "source": "https://github.com/prisma/skills/prisma-cli",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:29.746325-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-cli",
+      "version": "4d24bca",
+      "tree_hash": "5322efba22d056ea23888a2da201eef42c45a975",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:ad04e9a51c7338ebd1c823848808b90d4d38b2e4a55ffc49671e7d9477cec2dd",
+        "references/agent-safety.md": "sha256:66f06b408c2d4a7d0e950a4dd23565c0227f58acd80751f18d7dfbffc9685526",
+        "references/complete.md": "sha256:75c24fbd44500c356998d57215ebdf4ba593a5cb90c2df6fea8c688a4901a056",
+        "references/db-execute.md": "sha256:2cd76d47f204a71c635154400617bc94bf014e588e8ff506f2a095f9f6b0e253",
+        "references/db-pull.md": "sha256:3c446ef9f3e76ee471ab2384cde7998fdaff86b8efa42378ef8cc585deddedd9",
+        "references/db-push.md": "sha256:51d5b4afa8f79107e4e893c3de571d23645c8a4a012d78971cb16e316fb40db5",
+        "references/db-seed.md": "sha256:c86060e141749e46a490b42f8bf6cb6f3abfb1394b71e72d1581b4735f0102bb",
+        "references/debug.md": "sha256:14f7d956ebd86b874f9bea051c07f828bab8ac1020cd440eb8ec89cf64dffdd6",
+        "references/dev.md": "sha256:dbb420492bbd8276ce21ce88cb080f05f9a6591dedbed3db0956e7f095710f96",
+        "references/format.md": "sha256:9943b440cf4d576b552e1732e296482d761e2c0ae1e7456b97630add2918a05f",
+        "references/generate.md": "sha256:85c801290339e9ad1aa110cc9879abbfab31e998536c14ae8c810ab4cfdf6b9b",
+        "references/init.md": "sha256:edd87b6701170e55a62490418d0423104d0600af1ffd285d506ca68ae1549d7e",
+        "references/mcp.md": "sha256:761fa4b6d828f2e871d2d058ccfe6b1d5ad29329327420afde98cf244bbfd953",
+        "references/migrate-deploy.md": "sha256:2d6d669383b0742ab2dc30c4aee1579856f908647ea8b5789a54c3c16ace713f",
+        "references/migrate-dev.md": "sha256:804fe7e60e3b315376bf70293ef2fb0be46a250f6187fb3f19ed00a91dd28fb2",
+        "references/migrate-diff.md": "sha256:daf77c34fdac2d578c0de12d385468255878fd7f0b473473de8ee0e4cff0991c",
+        "references/migrate-reset.md": "sha256:ae05eff0b9ac4531af88a5e0d69bee81a1d9ffcd67d3fb49800d8491a8b93a24",
+        "references/migrate-resolve.md": "sha256:a95055830a76d020f0cf06a2ea08d9a4a7858cd315d6319a6cb0c2444fdc1470",
+        "references/migrate-status.md": "sha256:bacd09ee8be1957e66c1d56c07f4eca4a08533bed9c37994ffd00ec6c5a88730",
+        "references/studio.md": "sha256:2354f79d63c0734e13170ae3e59b47da1d8f5a363ff2af2194cda2da0b5b39d2",
+        "references/validate.md": "sha256:27d9262345daad8c07293927a524c11bb0b9bf9dd58cd94728c7c38c65e7726f"
+      }
+    },
+    "prisma/prisma-client-api": {
+      "source": "https://github.com/prisma/skills/prisma-client-api",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:29.836933-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-client-api",
+      "version": "4d24bca",
+      "tree_hash": "dec001638a9fa3f000e47ab9609752df35d52728",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:ba094b64a1f27806cc1210b6c217dfc29bd744d7430960e214a82db79627160f",
+        "references/client-methods.md": "sha256:2113d60e37017220395b59adbe244d6f157235041301ac47193eaa5a90881c7f",
+        "references/constructor.md": "sha256:90be727e5ec7142c2e9ee4c8d40d9683b6fc8ce29061bb52feb0058c944e1c61",
+        "references/filters.md": "sha256:da052f732cfb7cfdbaa4691809bb30d88e9f72115b4cfb6bb2f4d8113f38ff21",
+        "references/model-queries.md": "sha256:86c23f822803e6e250bd8c9de214fd1724d7847a9ee4f1798a6e253d7aadd63f",
+        "references/query-options.md": "sha256:18044ee8cc142f73dcfce4f667ff51acf678cb7584823dcc49e97e080c78d490",
+        "references/raw-queries.md": "sha256:23b394111cc79a08d2852622620a44e4e4b76815cf44b04ce92589dee7951dbd",
+        "references/relations.md": "sha256:f6a7b701d823b125e6208e4baadacc3209b068a5c770fbed3d7b60bb7a92df49",
+        "references/transactions.md": "sha256:d9b441e7113d2bba8a39e639d9560925b464aaa585322ba460e3f2fed00f398e"
+      }
+    },
+    "prisma/prisma-compute": {
+      "source": "https://github.com/prisma/skills/prisma-compute",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:29.969228-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-compute",
+      "version": "4d24bca",
+      "tree_hash": "1685137da79771ddbdd81fc53a20e9c456c31988",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:c22850acd10955df858784189f02f8c41e90853d7c89c05aa2c9aecc8f38dffb",
+        "references/app-composer-setup.md": "sha256:1201f4ea4643e29193630530efb4dd6309e5baacd1a2827bcd01f16b42ea86e5",
+        "references/app-framework-builds.md": "sha256:1096e470069387560e109c7dee33fb37338f88dd991eeafc69afd672f8cce063",
+        "references/automation-create-prisma.md": "sha256:71e4f89ea7839dde2cab86703880fc5749c64f827a77bc3d67d61f37009f8e47",
+        "references/automation-rest-api.md": "sha256:919acec2f576a75d9e09ada0ef5c5ac64f7f09f495e5c839f5ea3f8c1a2de6d5",
+        "references/cli-command-map.md": "sha256:58d013bf07daa188e97cc24b88f76a1d6a80c24937fc211bf01b005d80b8d932",
+        "references/debug-deploy-failures.md": "sha256:9af9c2ac3599dd16f6054077263170ad6b2ce6ddb3cfca1dfd9b0ad191435d0e",
+        "references/deploy-cli-and-ci.md": "sha256:f4fce1be5e7fca4a183e795d25cac9ece2e515143a62db6fc3d0d64db55dde5e",
+        "references/deploy-existing-app.md": "sha256:1fb8c4433259f111b04bbc8ac6416e6c5a66136f98a49c85aba7e9b71b9a58a3",
+        "references/deploy-on-push.md": "sha256:622da8219ab5b33312f5fa38bf990e5d33ba7b87ccb469588b3e0c8925122214",
+        "references/ops-services-and-config.md": "sha256:5ff197225fad332d7bd70fd6ddeac06aa7572ab928c6dc0b7c21010223ee9216",
+        "references/runtime-requirements.md": "sha256:5c48cbfd6e0ee3effa1906376ba47032a6bc6c548ad7005ec7f8d6f550fa23ef"
+      }
+    },
+    "prisma/prisma-database-setup": {
+      "source": "https://github.com/prisma/skills/prisma-database-setup",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.001184-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-database-setup",
+      "version": "4d24bca",
+      "tree_hash": "97489aaf25ac8731739a9e0709d98e9bf99fd4ff",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:f1f95a5f596ad4260649a20e56cf77f1d24222b56ba6f7b12b24ec6e5ac39477"
+      }
+    },
+    "prisma/prisma-driver-adapter-implementation": {
+      "source": "https://github.com/prisma/skills/prisma-driver-adapter-implementation",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.043956-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-driver-adapter-implementation",
+      "version": "4d24bca",
+      "tree_hash": "d6d984ea48b522498683998ad27f830c32bd4bb8",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:cb8f4127acb259a1827140ee6201ed46f872021254902a86d5fadcd6d2b8a409"
+      }
+    },
+    "prisma/prisma-mongodb-upgrade": {
+      "source": "https://github.com/prisma/skills/prisma-mongodb-upgrade",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.103006-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-mongodb-upgrade",
+      "version": "4d24bca",
+      "tree_hash": "0d357a0372ba62a1f30b794878c075d01d482364",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:6f4b25ef8c7a703447d8388edc87889d45ca9aba8a0d0e87c7f81f71b986ed50",
+        "references/client-api-mapping.md": "sha256:fc9e0e569a2705232738854a3e00cfd9446ca3f33516d5a18c282240ca6575cf",
+        "references/decision-stay-or-migrate.md": "sha256:ad36c6b105e1169db786a6adae23eeb550b70b7cf732a7ced2a9327510bd02a7",
+        "references/migrations-mapping.md": "sha256:33236b64ef6f46e4613907945034b1cadd6384554ad564157e1d6f6b22497868",
+        "references/schema-contract-mapping.md": "sha256:3c5a428b8c01592029c7164d6ad16cced7d1c05579ffee64ee32ba7af3772c3c",
+        "references/verify-cutover-checklist.md": "sha256:f3b4f92cc21cf9c6a1c6fa094155d2f8f52da9a7f6abeff8d98cc7b79cdbaa7d"
+      }
+    },
+    "prisma/prisma-orm-setup": {
+      "source": "https://github.com/prisma/skills/prisma-orm-setup",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.167307-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-orm-setup",
+      "version": "4d24bca",
+      "tree_hash": "e7858a3cf33a250d89d7f6503d288bce1eaabf75",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:3acca3eded99f793ad72ad10e269a766b37315cbdb35e210be66a889b64bb9ec",
+        "references/v6-mongodb.md": "sha256:4462f0a04bf420de9d485ffee6c5dac6f21f1e80b2fb8e42015ebb6ed6017805",
+        "references/v7-client-setup.md": "sha256:ce3921ed1bdddb7264f557ff4441fdc3c3cfe2101543bb407f229f3c2a4a510e",
+        "references/v7-cockroachdb.md": "sha256:66cd90f769f128bf3192cb5120a5f935829f94bdf0a36c218551403f96ee8631",
+        "references/v7-mysql.md": "sha256:9540b7f975c48a0e3134620fa176780ca8443124d51dcd6a861e5a18dca8f69b",
+        "references/v7-postgresql.md": "sha256:a132d72598de08dc0c8276d9f44c36d2b7cf3e031fa4a0fa53ce9e6b038ef562",
+        "references/v7-prisma-postgres.md": "sha256:89fd2a14866b596011032f80a318caa9f82cbde678749d213dfc1d5fe4886c2b",
+        "references/v7-sqlite.md": "sha256:12503fac68f7f1197a3ae8d4d96764a78eb9a0eaa043d93f4ca7fa0b74641cf7",
+        "references/v7-sqlserver.md": "sha256:3979b71ca859e59a22309c7f1a89f22ddc0f0fce456d2c3b2ccdc2b1aea6f98c"
+      }
+    },
+    "prisma/prisma-postgres": {
+      "source": "https://github.com/prisma/skills/prisma-postgres",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.198385-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-postgres",
+      "version": "4d24bca",
+      "tree_hash": "0d319ba904bb528b84c2816373a8db183572d5eb",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:f8d565a1bc2f598ccfce6b0f9e9adcb3450ad65639e3e969a1e0d03e2d349c82"
+      }
+    },
+    "prisma/prisma-postgres-setup": {
+      "source": "https://github.com/prisma/skills/prisma-postgres-setup",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.254097-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-postgres-setup",
+      "version": "4d24bca",
+      "tree_hash": "c90d4dba316de69504bf745886279aff7e4e5527",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:cf616b449d5fabf69ffecf151d92ab41aaa429b4bd52c4323029db88eff644d6",
+        "references/operations.md": "sha256:f4dd332ce0e18a5244a7f527c4a0d05d29744a7a3119365b021214eec3421df3",
+        "references/provisioning.md": "sha256:750851f15387996f1499e9bad5af746672d3a32f39b09f40b45dcc5cbad17155",
+        "references/vercel-marketplace.md": "sha256:c04aa3c68dfeb88441502f414c0430c94396c4ab48e5c15066128b34ba9340ac"
+      }
+    },
+    "prisma/prisma-postgres-upgrade": {
+      "source": "https://github.com/prisma/skills/prisma-postgres-upgrade",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.305052-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-postgres-upgrade",
+      "version": "4d24bca",
+      "tree_hash": "d84ede3340ff9c6dce356b94a74c503eaa8c59f4",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:4ecb78c25e7fd42663b81f9b6c7ce0b194c096d58a3f1880c08d8094db621d5b",
+        "references/adopt-schema-and-migrations.md": "sha256:8e349d1b312145ee6706a1874423893400356ff2f177ff2b2f1ae4afcf484a5b",
+        "references/client-api-mapping.md": "sha256:3130a24791cd0ab935d7bf14fc9276cf3259551470a47e3f2da6c18d20cf3bd2",
+        "references/verify-upgrade-checklist.md": "sha256:82898bd7d96c734cc697092e86956ec1c33500c3231342abd0fffee9733930ed"
+      }
+    },
+    "prisma/prisma-upgrade-v7": {
+      "source": "https://github.com/prisma/skills/prisma-upgrade-v7",
+      "type": "github-subdir",
+      "group": "prisma",
+      "installed_at": "2026-12-14T11:52:30.378783-03:00",
+      "repo_url": "https://github.com/prisma/skills.git",
+      "subdir": "prisma-upgrade-v7",
+      "version": "4d24bca",
+      "tree_hash": "9bb6622199da9d620f23079293e137634956a360",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "file_hashes": {
+        "SKILL.md": "sha256:af25c4df848d751bb5d22aff3a9e933b296e858359a99d1a6718aed2ef4ce827",
+        "references/accelerate-users.md": "sha256:fa70c8d9b0ca4474448cd658d8e37bb701526de2efe01de9ce6f4294fdf032f3",
+        "references/driver-adapters.md": "sha256:5c4b4877492eaefbc9d63e42a9a117cb4ccf54887d99409259e65d897a38690f",
+        "references/env-variables.md": "sha256:5b11d1d625be73a9ac95c36f766cf1443f938e714f4b213fdd6130dac4d916a7",
+        "references/esm-support.md": "sha256:558b2cff56a303f3e8f9c4878e29b65f340a3f154c433989aa50bf76d60a06c9",
+        "references/prisma-config.md": "sha256:84e372368b2022f84c676326dc5437c5db3c6eba48e4cf5d442decc7d4846fc7",
+        "references/removed-features.md": "sha256:eb88f9dd5acf908b4f4296d120ae2d2401e4248fc70dbd399df4dd6b0349bd13",
+        "references/schema-changes.md": "sha256:cfd913c0d58b9e194c7ad7af96b95dbd0c1acd220e44eb1c1811db8bec0e318c"
+      }
+    },
     "pydantic/building-pydantic-ai-agents": {
       "source": "https://github.com/pydantic/skills/plugins/ai/skills/building-pydantic-ai-agents",
       "type": "github-subdir",
@@ -1708,6 +1927,22 @@
         "skills/teach",
         "skills/using-entire",
         "skills/what-happened"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/prisma/skills.git",
+      "skills": [
+        "prisma-cli",
+        "prisma-client-api",
+        "prisma-compute",
+        "prisma-database-setup",
+        "prisma-driver-adapter-implementation",
+        "prisma-mongodb-upgrade",
+        "prisma-orm-setup",
+        "prisma-postgres",
+        "prisma-postgres-setup",
+        "prisma-postgres-upgrade",
+        "prisma-upgrade-v7"
       ]
     }
   ]

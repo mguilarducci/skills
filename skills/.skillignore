@@ -61,3 +61,14 @@ mattpocock/writing-beats
 mattpocock/writing-fragments
 mattpocock/writing-shape
 restate/restate-harness
+prisma/prisma-cli
+prisma/prisma-client-api
+prisma/prisma-compute
+prisma/prisma-database-setup
+prisma/prisma-driver-adapter-implementation
+prisma/prisma-mongodb-upgrade
+prisma/prisma-orm-setup
+prisma/prisma-postgres
+prisma/prisma-postgres-setup
+prisma/prisma-postgres-upgrade
+prisma/prisma-upgrade-v7
